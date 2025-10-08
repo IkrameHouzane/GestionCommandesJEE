@@ -74,19 +74,19 @@ public class ProduitServlet extends HttpServlet {
     private void listProduits(HttpServletRequest request, HttpServletResponse response) throws Exception {
         List<Produit> listProduit = produitDao.findAll();
         request.setAttribute("listProduit", listProduit);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("produit.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/produit.jsp");
         dispatcher.forward(request, response);
     }
 
     private void showNewForm(HttpServletRequest request, HttpServletResponse response) throws Exception {
-        RequestDispatcher dispatcher = request.getRequestDispatcher("produit-form.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/produit-form.jsp");
         dispatcher.forward(request, response);
     }
 
     private void showEditForm(HttpServletRequest request, HttpServletResponse response) throws Exception {
         Long id = Long.parseLong(request.getParameter("id"));
         Produit existingProduit = produitDao.findById(id);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("produit-form.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/produit-form.jsp");
         request.setAttribute("produit", existingProduit);
         dispatcher.forward(request, response);
     }

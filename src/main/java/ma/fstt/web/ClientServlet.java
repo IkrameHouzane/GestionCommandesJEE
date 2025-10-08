@@ -74,19 +74,19 @@ public class ClientServlet extends HttpServlet {
     private void listClients(HttpServletRequest request, HttpServletResponse response) throws Exception {
         List<Client> listClient = clientDao.findAll();
         request.setAttribute("listClient", listClient);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("client.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/client.jsp");
         dispatcher.forward(request, response);
     }
 
     private void showNewForm(HttpServletRequest request, HttpServletResponse response) throws Exception {
-        RequestDispatcher dispatcher = request.getRequestDispatcher("client-form.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/client-form.jsp");
         dispatcher.forward(request, response);
     }
 
     private void showEditForm(HttpServletRequest request, HttpServletResponse response) throws Exception {
         Long id = Long.parseLong(request.getParameter("id"));
         Client existingClient = clientDao.findById(id);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("client-form.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/client-form.jsp");
         request.setAttribute("client", existingClient);
         dispatcher.forward(request, response);
     }

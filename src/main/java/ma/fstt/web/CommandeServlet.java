@@ -89,7 +89,7 @@ public class CommandeServlet extends HttpServlet {
         }
 
         request.setAttribute("listCommande", listCommande);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("commande.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/commande.jsp");
         dispatcher.forward(request, response);
     }
 
@@ -101,7 +101,7 @@ public class CommandeServlet extends HttpServlet {
 
         List<Client> listClient = clientDao.findAll();
         request.setAttribute("listClient", listClient);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("commande-form.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/commande-form.jsp");
         dispatcher.forward(request, response);
     }
 
@@ -111,7 +111,7 @@ public class CommandeServlet extends HttpServlet {
         List<Client> listClient = clientDao.findAll();
         request.setAttribute("commande", existingCommande);
         request.setAttribute("listClient", listClient);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("commande-form.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/commande-form.jsp");
         dispatcher.forward(request, response);
     }
 

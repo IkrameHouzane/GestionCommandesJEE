@@ -81,7 +81,7 @@ public class LigneCommandeServlet extends HttpServlet {
     private void listLignesCommande(HttpServletRequest request, HttpServletResponse response) throws Exception {
         List<LigneCommande> listLigneCommande = ligneCommandeDao.findAll();
         request.setAttribute("listLigneCommande", listLigneCommande);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("ligne-commande.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/ligne-commande.jsp");
         dispatcher.forward(request, response);
     }
 
@@ -90,7 +90,7 @@ public class LigneCommandeServlet extends HttpServlet {
         List<Produit> listProduit = produitDao.findAll();
         request.setAttribute("listCommande", listCommande);
         request.setAttribute("listProduit", listProduit);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("ligne-commande-form.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/ligne-commande-form.jsp");
         dispatcher.forward(request, response);
     }
 
@@ -102,7 +102,7 @@ public class LigneCommandeServlet extends HttpServlet {
         request.setAttribute("ligneCommande", existingLigne);
         request.setAttribute("listCommande", listCommande);
         request.setAttribute("listProduit", listProduit);
-        RequestDispatcher dispatcher = request.getRequestDispatcher("ligne-commande-form.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/WEB-INF/views/ligne-commande-form.jsp");
         dispatcher.forward(request, response);
     }
 
