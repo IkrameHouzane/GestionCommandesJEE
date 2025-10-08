@@ -1,0 +1,63 @@
+:root {
+    --primary-color: #2c3e50; /* Bleu nuit */
+    --secondary-color: #34495e; /* Bleu plus clair */
+    --accent-color: #f1c40f; /* Jaune/Or */
+    --text-color: #ecf0f1; /* Blanc cassé */
+    --bg-color: #ecf0f1; /* Fond gris clair */
+    --card-bg-color: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: #333;
+}
+
+.navbar-custom {
+    background-color: var(--primary-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: var(--text-color);
+}
+
+.navbar-custom .nav-link:hover {
+    color: var(--accent-color);
+}
+
+.card-dashboard {
+    transition: transform .2s, box-shadow .2s;
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.card-dashboard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,.1);
+}
+
+.card-dashboard .card-body i {
+    font-size: 3rem;
+    color: var(--primary-color);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0,0,0,.05);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.page-title {
+    color: var(--primary-color);
+    font-weight: 600;
+}
