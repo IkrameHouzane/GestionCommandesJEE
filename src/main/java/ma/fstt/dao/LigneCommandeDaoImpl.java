@@ -13,7 +13,7 @@ import java.util.List;
 public class LigneCommandeDaoImpl implements ILigneCommandeDao {
 
     public LigneCommandeDaoImpl() {
-        // Default constructor
+        // constructeur par défaut
     }
 
     @Override

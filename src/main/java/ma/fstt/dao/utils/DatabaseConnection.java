@@ -10,15 +10,15 @@ import java.sql.SQLException;
 public class DatabaseConnection {
 
     private static DatabaseConnection instance;
-    private DataSource dataSource;
+    private DataSource dataSource; //Pool de connexions géré par WildFly. Plus efficace que créer une connexion à chaque fois
+
 
     private DatabaseConnection() {
         try {
             // Look up the DataSource from JNDI
-            Context initContext = new InitialContext();
+            Context initContext = new InitialContext();  //Crée le contexte JNDI
             dataSource = (DataSource) initContext.lookup("java:/MySqlDS");
         } catch (NamingException e) {
-            // Handle the exception (e.g., log it or throw a runtime exception)
             throw new RuntimeException("Cannot find DataSource in JNDI", e);
         }
     }

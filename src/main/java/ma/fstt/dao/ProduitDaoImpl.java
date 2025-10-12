@@ -13,7 +13,7 @@ import java.util.List;
 public class ProduitDaoImpl implements IProduitDao {
 
     public ProduitDaoImpl() {
-        // Default constructor
+        // constructeur par défaut
     }
 
     @Override

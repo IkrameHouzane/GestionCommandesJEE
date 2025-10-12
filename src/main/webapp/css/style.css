@@ -1,9 +1,9 @@
 :root {
-    --primary-color: #2c3e50; /* Bleu nuit */
-    --secondary-color: #34495e; /* Bleu plus clair */
-    --accent-color: #f1c40f; /* Jaune/Or */
-    --text-color: #ecf0f1; /* Blanc cassé */
-    --bg-color: #ecf0f1; /* Fond gris clair */
+    --primary-color: #2c3e50;
+    --secondary-color: #34495e;
+    --accent-color: #f1c40f;
+    --text-color: #ecf0f1;
+    --bg-color: #ecf0f1;
     --card-bg-color: #ffffff;
 }
 

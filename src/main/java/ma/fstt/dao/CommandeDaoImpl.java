@@ -13,7 +13,7 @@ import java.util.List;
 public class CommandeDaoImpl implements ICommandeDao {
 
     public CommandeDaoImpl() {
-        // Default constructor
+        // constructeur par défaut
     }
 
     @Override
